@@ -1,0 +1,7 @@
+frontEnd -> 
+ng serve
+
+Backend->
+venv\Scripts\activate
+python manage.py runserver
+
